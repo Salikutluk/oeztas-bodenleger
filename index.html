@@ -51,14 +51,15 @@
   .card.media { overflow: hidden; }
   .card.media img { display: block; width: calc(100% + 2 * var(--space-3)); max-width: none; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: calc(-1 * var(--space-3)) calc(-1 * var(--space-3)) var(--space-2); }
 
-  .gallery { gap: var(--space-2); }
-  .gallery figure { margin: 0; }
-  .gallery img, .ph { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-sm); }
-  .ph { background: var(--oak-200); display: grid; place-items: center; font-size: 14px; }
-  figcaption { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-top: var(--space-1); }
 
   .cols { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
   address { font-style: normal; }
+  .about { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; }
+  .lead { font-size: 20px; line-height: 30px; }
+  .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+  .facts li { background: var(--surface-000); border: 1px solid var(--line); border-left: 4px solid var(--oak-500); border-radius: var(--radius-md); padding: var(--space-2) var(--space-3); color: var(--ink-muted); }
+  .fact { display: block; font-family: var(--font-display); font-size: 32px; line-height: 1.2; color: var(--ink); }
+  @media (max-width: 760px) { .about { grid-template-columns: 1fr; gap: var(--space-3); } }
   .todo { background: var(--oak-200); padding: 0 4px; }
 
   footer { background: var(--slate-800); color: var(--on-dark); padding: var(--space-3) 0; font-size: 14px; line-height: 20px; }
@@ -116,39 +117,23 @@
     </div>
   </section>
 
-  <section id="referenzen">
-    <div class="wrap">
-      <div class="eyebrow">Unsere Arbeit</div>
-      <h2>Referenzen</h2>
-      <!-- PLATZHALTER: replace each .ph div with <img src="bilder/NAME.jpg" alt="..." loading="lazy"> -->
-      <div class="grid gallery">
-        <figure><div class="ph">Foto 1</div><figcaption>Bildunterschrift folgt</figcaption></figure>
-        <figure><div class="ph">Foto 2</div><figcaption>Bildunterschrift folgt</figcaption></figure>
-        <figure><div class="ph">Foto 3</div><figcaption>Bildunterschrift folgt</figcaption></figure>
-        <figure><div class="ph">Foto 4</div><figcaption>Bildunterschrift folgt</figcaption></figure>
-        <figure><div class="ph">Foto 5</div><figcaption>Bildunterschrift folgt</figcaption></figure>
-        <figure><div class="ph">Foto 6</div><figcaption>Bildunterschrift folgt</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="ueber-uns">
-    <div class="wrap cols">
+  <section id="ueber-uns">
+    <div class="wrap about">
       <div>
         <div class="eyebrow">Über uns</div>
-        <h2>Ihr Bodenleger vor Ort</h2>
-        <p>Seit 1996 verlegen wir Bodenbeläge aller Art. <span class="todo">Platzhalter:</span> Wer dahintersteht und was Kunden erwarten können.</p>
+        <h2>Aus Viernheim für ganz Deutschland</h2>
+        <p class="lead">Seit 1996 verlegen wir Bodenbeläge aller Art: von Vinyl, Laminat und Teppich bis Linoleum, Kautschuk und Kork. Dazu gehört alles, was ein neuer Boden braucht, vom Untergrund über das Material bis zur Entsorgung des alten Belags.</p>
+        <p>Am schnellsten erreichen Sie uns telefonisch unter <a href="tel:+491726503208">0172-6503208</a> oder per E-Mail an <a href="mailto:OeztasBL@gmx.de">OeztasBL@gmx.de</a>.</p>
       </div>
-      <div>
-        <h3>Einsatzgebiet</h3>
-        <p>Wir sind deutschlandweit für Sie im Einsatz.</p>
-        <h3>Erreichbarkeit</h3>
-        <p><span class="todo">Platzhalter:</span> Mo–Fr 8–18 Uhr, Sa nach Vereinbarung.</p>
-      </div>
+      <ul class="facts">
+        <li><span class="fact">Seit 1996</span>Erfahrung mit Bodenbelägen aller Art</li>
+        <li><span class="fact">Viernheim</span>Unser Sitz in der Bruno-Taut Str.&nbsp;11</li>
+        <li><span class="fact">Deutschlandweit</span>Wir kommen zu Ihnen, egal wo Ihr Projekt liegt</li>
+      </ul>
     </div>
   </section>
 
-  <section id="kontakt">
+  <section class="band" id="kontakt">
     <div class="wrap">
       <div class="eyebrow">Wir freuen uns auf Ihren Anruf</div>
       <h2>Kontakt</h2>
@@ -167,7 +152,7 @@
     </div>
   </section>
 
-  <section class="band" id="impressum">
+  <section id="impressum">
     <div class="wrap">
       <h2>Impressum</h2>
       <p><span class="todo">Platzhalter:</span> Inhaber, Rechtsform, USt-IdNr., Handwerkskammer und Datenschutzerklärung folgen.</p>

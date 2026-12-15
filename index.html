@@ -6,69 +6,7 @@
 <meta name="robots" content="noindex"><!-- draft: remove when the site goes live -->
 <title>ÖZTAS Bodenleger – Bodenverlegung in Viernheim</title>
 <meta name="description" content="ÖZTAS Bodenleger aus Viernheim, seit 1996: Vinyl, Teppich, PVC, Linoleum, Laminat und mehr – deutschlandweit verlegt. Tel. 0172-6503208.">
-<style>
-  /* Tokens from the ÖZTAS Bodenleger design system */
-  :root {
-    --surface-000: #ffffff; --surface-100: #faf7f2; --surface-200: #f0eae0;
-    --ink: #1a1714; --ink-muted: #5f574e; --line: #d9cfc0;
-    --oak-200: #e6d2b5; --oak-500: #a8743a; --oak-700: #7a4f1f;
-    --slate-800: #2b2f33; --on-dark: #faf7f2;
-    --space-1: 8px; --space-2: 16px; --space-3: 32px; --space-4: 64px;
-    --radius-sm: 2px; --radius-md: 4px; --radius-lg: 8px;
-    /* No Google Fonts link on purpose: loading fonts from Google needs consent under GDPR.
-       For the same script on every device, put a font file next to this page and add @font-face. */
-    --font-display: "Apple Chancery", "Lucida Calligraphy", "Monotype Corsiva", "URW Chancery L", cursive;
-    --font-sans: Arial, Helvetica, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--surface-100); color: var(--ink); font: 17px/26px var(--font-sans); }
-  a { color: var(--oak-700); }
-  a:focus-visible { outline: 2px solid var(--oak-700); outline-offset: 2px; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 var(--space-3); }
-  section { padding: var(--space-4) 0; }
-  .band { background: var(--surface-200); }
-  h1, h2 { font-family: var(--font-display); font-weight: 400; margin: 0; }
-  h2 { font-size: 40px; line-height: 1.1; margin-bottom: var(--space-3); }
-  h3 { font-size: 20px; line-height: 28px; margin: 0 0 var(--space-1); }
-  p { margin: 0 0 var(--space-2); }
-  .eyebrow { font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--oak-700); margin-bottom: var(--space-1); }
-
-  header { background: var(--surface-000); border-bottom: 1px solid var(--line); padding: var(--space-3) 0 var(--space-2); }
-  .wordmark { font-size: clamp(40px, 8vw, 64px); line-height: 1; }
-  .contactline { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); margin-top: var(--space-2); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
-  .contactline a { color: inherit; }
-
-  .hero p { font-size: 20px; line-height: 30px; max-width: 640px; }
-  .btn { display: inline-block; background: var(--oak-700); color: var(--on-dark); text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 14px 24px; border-radius: var(--radius-md); }
-  .btn:hover { background: var(--ink); }
-
-  .grid { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); list-style: none; margin: 0; padding: 0; }
-  .card { background: var(--surface-000); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-3); }
-  .group { margin: var(--space-3) 0 var(--space-2); }
-  .group:first-of-type { margin-top: 0; }
-  .card p { margin: 0; color: var(--ink-muted); }
-  .card.media { overflow: hidden; }
-  .card.media img { display: block; width: calc(100% + 2 * var(--space-3)); max-width: none; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: calc(-1 * var(--space-3)) calc(-1 * var(--space-3)) var(--space-2); }
-
-
-  .cols { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-  address { font-style: normal; }
-  .about { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; }
-  .lead { font-size: 20px; line-height: 30px; }
-  .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
-  .facts li { background: var(--surface-000); border: 1px solid var(--line); border-left: 4px solid var(--oak-500); border-radius: var(--radius-md); padding: var(--space-2) var(--space-3); color: var(--ink-muted); }
-  .fact { display: block; font-family: var(--font-display); font-size: 32px; line-height: 1.2; color: var(--ink); }
-  @media (max-width: 760px) { .about { grid-template-columns: 1fr; gap: var(--space-3); } }
-  .legal { max-width: 760px; }
-  .legal h3 { margin-top: var(--space-3); }
-  .legal p { margin: 0 0 var(--space-2); }
-  .legal .note { color: var(--ink-muted); font-size: 14px; line-height: 20px; }
-  .legal a { overflow-wrap: anywhere; }
-
-  footer { background: var(--slate-800); color: var(--on-dark); padding: var(--space-3) 0; font-size: 14px; line-height: 20px; }
-  footer a { color: var(--on-dark); }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -155,76 +93,10 @@
       </div>
     </div>
   </section>
-
-  <section id="impressum">
-    <div class="wrap legal">
-      <h2>Impressum</h2>
-      <p class="note">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</p>
-
-      <h3>Anbieter</h3>
-      <p>ÖZTAS Bodenleger<br>
-      Inhaber: Mehmet Öztas<br>
-      Bruno-Taut-Str. 11<br>
-      68519 Viernheim</p>
-      <p>Rechtsform: Einzelunternehmen</p>
-
-      <h3>Kontakt</h3>
-      <p>Telefon: <a href="tel:+491726503208">0172 650 32 08</a><br>
-      E-Mail: <a href="mailto:OeztasBL@gmx.de">OeztasBL@gmx.de</a></p>
-
-      <h3>Umsatzsteuer-ID</h3>
-      <p>Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>DE245619644</p>
-
-      <h3>Zuständige Kammer</h3>
-      <p>Handwerkskammer Frankfurt-Rhein-Main<br>
-      Bockenheimer Landstraße 21<br>
-      60325 Frankfurt am Main<br>
-      Website: <a href="https://www.hwk-rhein-main.de" rel="noopener">www.hwk-rhein-main.de</a></p>
-
-      <h3>Verbraucherstreitbeilegung</h3>
-      <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
-    </div>
-  </section>
-
-  <section class="band" id="datenschutz">
-    <div class="wrap legal">
-      <h2>Datenschutzerklärung</h2>
-      <p>Wir freuen uns über Ihren Besuch. Diese Website verwendet keine Cookies, kein Tracking, keine Analysewerkzeuge und keine eingebetteten Inhalte von Drittanbietern (zum Beispiel keine Google Fonts oder Karten). Im Folgenden erklären wir, welche personenbezogenen Daten trotzdem verarbeitet werden und welche Rechte Sie haben.</p>
-
-      <h3>1. Verantwortlicher</h3>
-      <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br>
-      ÖZTAS Bodenleger, Inhaber Mehmet Öztas<br>
-      Bruno-Taut-Str. 11, 68519 Viernheim<br>
-      Telefon: <a href="tel:+491726503208">0172 650 32 08</a><br>
-      E-Mail: <a href="mailto:OeztasBL@gmx.de">OeztasBL@gmx.de</a></p>
-
-      <h3>2. Hosting und Server-Logfiles</h3>
-      <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website übermittelt Ihr Browser automatisch technische Daten an den Server, die dort in sogenannten Server-Logfiles gespeichert werden. Dazu gehören insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Seite, die zuvor besuchte Seite (Referrer) sowie Browsertyp und Betriebssystem.</p>
-      <p>Diese Daten sind technisch nötig, um die Website auszuliefern und ihre Sicherheit und Stabilität zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in einer sicheren und funktionsfähigen Bereitstellung der Website. Wir selbst werten diese Daten nicht aus.</p>
-      <p>Dabei können Daten in die USA übermittelt werden. GitHub, Inc. ist nach dem EU-US Data Privacy Framework zertifiziert; für die USA besteht insoweit ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Weitere Informationen finden Sie in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
-
-      <h3>3. Kontakt per Telefon oder E-Mail</h3>
-      <p>Wenn Sie uns anrufen oder eine E-Mail schreiben, verarbeiten wir Ihre Angaben (zum Beispiel Name, Telefonnummer, E-Mail-Adresse, Anschrift und Ihr Anliegen), um Ihre Anfrage zu bearbeiten und Ihnen ein Angebot zu machen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage auf einen Auftrag zielt, und im Übrigen Art. 6 Abs. 1 lit. f DSGVO (unser Interesse, Anfragen zu beantworten). Wir löschen die Daten, sobald sie nicht mehr erforderlich sind, es sei denn, gesetzliche Aufbewahrungsfristen (zum Beispiel nach Handels- und Steuerrecht) stehen dem entgegen.</p>
-
-      <h3>4. Ihre Rechte</h3>
-      <p>Sie haben jederzeit das Recht auf Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO), auf Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie das Recht, einer Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO aus Gründen, die sich aus Ihrer besonderen Situation ergeben, zu widersprechen (Art. 21). Wenden Sie sich dazu einfach an die oben genannten Kontaktdaten.</p>
-
-      <h3>5. Beschwerderecht bei der Aufsichtsbehörde</h3>
-      <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Für uns zuständig ist:<br>
-      Der Hessische Beauftragte für Datenschutz und Informationsfreiheit<br>
-      Postfach 31 63, 65021 Wiesbaden<br>
-      Website: <a href="https://datenschutz.hessen.de" rel="noopener">datenschutz.hessen.de</a></p>
-
-      <h3>6. Keine Pflicht zur Bereitstellung, keine automatisierten Entscheidungen</h3>
-      <p>Sie sind nicht verpflichtet, uns personenbezogene Daten zu geben. Ohne Ihre Kontaktdaten können wir Ihre Anfrage allerdings nicht beantworten. Eine automatisierte Entscheidungsfindung oder ein Profiling findet nicht statt.</p>
-
-      <p class="note">Stand: Dezember 2026</p>
-    </div>
-  </section>
 </main>
 
 <footer>
-  <div class="wrap">© ÖZTAS Bodenleger · Bruno-Taut-Str. 11 · 68519 Viernheim · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></div>
+  <div class="wrap">© ÖZTAS Bodenleger · Bruno-Taut-Str. 11 · 68519 Viernheim · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
 </footer>
 
 </body>
